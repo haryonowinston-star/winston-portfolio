@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Start-Sleep -Seconds 5)",
+      "Bash(Get-Content \"C:\\\\Users\\\\haryo\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-haryo-my-app\\\\cf148b72-09a5-430f-9737-ed966bd1b435\\\\tasks\\\\bx3rqnfc3.output\" -Tail 20)",
+      "Bash(curl -s http://localhost:3000)"
+    ]
+  }
+}
